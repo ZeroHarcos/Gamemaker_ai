@@ -17,26 +17,26 @@ IMPORTANT:
 CHAR_WORLD_TEMPLATE = """
 {
     "character": {
-        "name": "Adrián",
-        "appearance": "MAGYAR LEÍRÁS: eros,izmos, szakallas karizmatikus.",
+        "name": "adrian",
+        "appearance": "MAGYAR LEÍRÁS: izmos, eros, szakallas",
         "skills": [
-            "Légi Navigáció",
-            "Mechanika"
+            "ijjak",
+            "célás"
         ],
-        "backstory": "MAGYAR ÖSSZEFOGLALÓ: eros,izmos, szakallas karizmatikus.",
+        "backstory": "MAGYAR ÖSSZEFOGLALÓ: sivatagi zsoldos .",
         "role": "antagonista",
         "personality": "karizmatikus, bátor, ravasz"
     },
     "world": {
         "name": "kiskoros",
-        "era": "kozepkori fantazia",
+        "era": "kozepkor",
         "tone": "kalandos, drámai",
         "regions": [
-            "Felhővárosok",
-            "Lebegő szigetek"
+            "sivatag",
+            "homokkal teli vilag"
         ],
-        "summary": "sivatagos "
+        "summary": "kopar sivatgi vilag"
     },
-    "image_prompt": "adrian in the desert of Adrián, from the world of kiskoros. kozepkori fantazia style, ultra-detailed, cinematic lighting, concept art."
+    "image_prompt": "sivatagi vilag with adrian from kiskoros. kozepkor style, ultra-detailed, concept art."
 }
 """
